@@ -14,3 +14,5 @@ cheerful so the mess reads funny, not sad.
 
 Pure TypeScript, deterministic pixel painting, own PNG encoder
 (zlib + CRC32), flat colors for a tiny file. No text anywhere in the image.
+
+Validated locally before submission.
